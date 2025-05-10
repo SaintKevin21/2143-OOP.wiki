@@ -9,3 +9,25 @@ Polymorphism means "many forms." In OOP, it allows objects of **different classe
 
 ## Example in C++
 
+cpp
+class Animal {
+public:
+    virtual void speak() {
+        cout << "The animal makes a sound." << endl;
+    }
+};
+
+class Dog : public Animal {
+public:
+    void speak() override {
+        cout << "The dog barks." << endl;
+    }
+};
+
+int main() {
+    Animal* a1 = new Dog();
+ 
+    a1->speak();  // The dog barks.
+
+    delete a1;
+}

@@ -8,7 +8,7 @@
 ## 🧪 Example: Class and Object in C++
 
 ```cpp
-class Dog {
+class Dog //class {
 public:
     string name;
     int age;
@@ -16,4 +16,7 @@ public:
     void bark() {
         cout << name << " says woof!" << endl;
     }
+
+int main() {
+    Dog myDog; //object
 };
